@@ -1,0 +1,9 @@
+streamlit
+requests
+geopy
+firebase-admin
+twilio
+pandas
+numpy
+Pillow
+python-dotenv

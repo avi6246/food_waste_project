@@ -1,0 +1,16 @@
+NGO_ID,NGO_Name,City,State,Contact,Email,Capacity (Meals/Day),Operating_Area,Partnered_Restaurants,accepts_cooked,lat,lon,rating,max_distance_km
+NGO001,Food for All,Hyderabad,Telangana,9876543210,foodforall@ngo.org,5000,Urban,15,True,17.3850,78.4867,4.6,10
+NGO002,Anna Daan,Warangal,Telangana,9876501234,annadaan@ngo.org,3000,Semi-Urban,8,True,17.9784,79.5941,4.2,8
+NGO003,Roti Bank,Mumbai,Maharashtra,9898989898,rotibank@ngo.org,8000,Urban,25,False,19.0760,72.8777,4.8,12
+NGO004,Feeding India,Pune,Maharashtra,9891234567,feedingindia@ngo.org,6000,Urban,18,True,18.5204,73.8567,4.5,10
+NGO005,Helping Hands,Bengaluru,Karnataka,9745612345,helpinghands@ngo.org,4000,Urban & Rural,12,True,12.9716,77.5946,4.4,9
+NGO006,Smile Foundation,Chennai,Tamil Nadu,9123456780,smilefoundation@ngo.org,7000,Urban,20,False,13.0827,80.2707,4.3,10
+NGO007,Food Relief,Delhi,Delhi,9811111111,foodrelief@ngo.org,9000,Urban,30,True,28.7041,77.1025,4.7,15
+NGO008,Rashtriya Anna Seva,Patna,Bihar,9700000000,rashtriyaanna@ngo.org,3500,Semi-Urban & Rural,10,True,25.5941,85.1376,4.1,8
+NGO009,Jan Kalyan,Jaipur,Rajasthan,9600000000,jankalyan@ngo.org,4500,Urban & Semi-Urban,11,False,26.9124,75.7873,4.0,10
+NGO010,Bhojan Daan,Ahmedabad,Gujarat,9500000000,bhojandaan@ngo.org,5200,Urban,14,True,23.0225,72.5714,4.2,10
+NGO011,Seva Trust,Lucknow,Uttar Pradesh,9400000000,sevatrust@ngo.org,4800,Semi-Urban,13,True,26.8467,80.9462,4.3,9
+NGO012,Hunger Free,Chandigarh,Chandigarh,9300000000,hungerfree@ngo.org,3200,Urban,9,False,30.7333,76.7794,4.1,8
+NGO013,Food Connect,Kolkata,West Bengal,9200000000,foodconnect@ngo.org,7500,Urban & Rural,22,True,22.5726,88.3639,4.5,12
+NGO014,Sahara NGO,Bhopal,Madhya Pradesh,9100000000,sahara@ngo.org,4000,Semi-Urban,12,True,23.2599,77.4126,4.2,10
+NGO015,Asha Ki Roti,Dehradun,Uttarakhand,9000000000,ashakiroti@ngo.org,2800,Rural,7,False,30.3165,78.0322,4.0,7
